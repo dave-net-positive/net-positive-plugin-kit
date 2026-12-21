@@ -1,0 +1,12 @@
+{
+  "name": "net-positive-plugin-kit",
+  "displayName": "Net Positive Plugin Kit",
+  "version": "0.1.0",
+  "description": "Create, check and maintain Claude plugins to Anthropic's plugin directory standards, with a deterministic pre-submission validator, a directory-ready scaffolder and release tooling.",
+  "author": {
+    "name": "David Wilbourn"
+  },
+  "repository": "https://github.com/dave-net-positive/net-positive-plugin-kit",
+  "license": "MIT",
+  "keywords": ["plugins", "directory", "validation", "pre-submission", "scaffolding", "release", "net-positive"]
+}

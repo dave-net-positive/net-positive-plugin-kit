@@ -1,0 +1,19 @@
+{
+  "name": "acme-release-notes",
+  "displayName": "Acme Release Notes",
+  "description": "Drafts release notes from merged pull requests and checks them against the Acme style guide.",
+  "author": {"name": "Acme Ltd", "url": "https://acme.example"},
+  "license": "MIT",
+  "version": "0.1.0",
+  "keywords": ["release-notes", "changelog"],
+  "repository": "https://github.com/acme/acme-release-notes",
+  "skills": [
+    {
+      "name": "draft",
+      "description": "Drafts release notes from merged pull requests. Use when the user asks for release notes, a changelog entry or a summary of what shipped.",
+      "steps": ["Step 1: Collect merged PRs (run scripts/collect.py)", "Step 2: Draft notes", "Step 3: Check style"],
+      "scripts": true,
+      "references": true
+    }
+  ]
+}

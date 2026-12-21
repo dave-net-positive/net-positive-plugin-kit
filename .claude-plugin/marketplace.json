@@ -1,0 +1,11 @@
+{
+  "name": "net-positive-plugin-kit",
+  "owner": {"name": "David Wilbourn"},
+  "plugins": [
+    {
+      "name": "net-positive-plugin-kit",
+      "source": "./",
+      "description": "Create, check and maintain Claude plugins to Anthropic's plugin directory standards."
+    }
+  ]
+}
