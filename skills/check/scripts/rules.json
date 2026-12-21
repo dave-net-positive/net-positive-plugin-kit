@@ -1,0 +1,47 @@
+{
+  "retrieved": "2026-12-21",
+  "sources": [
+    "https://claude.com/docs/plugins/pre-submission-checklist",
+    "https://claude.com/docs/directory/publish",
+    "https://code.claude.com/docs/en/plugins/manifest-reference",
+    "https://code.claude.com/docs/en/hooks"
+  ],
+  "limits": {
+    "readme_min_words": 40,
+    "file_hold_bytes": 262144,
+    "file_stop_bytes": 5242880,
+    "plugin_max_files": 512,
+    "repo_max_entries": 10000,
+    "repo_max_unpacked_bytes": 268435456,
+    "name_max": 64,
+    "minified_line_chars": 1000
+  },
+  "reserved_whole_names": ["claude", "anthropic", "anthropics", "official", "plugin", "mcp", "test", "claude-code", "claude-mods"],
+  "reserved_prefixes": ["claude-", "anthropic-", "anthropics-", "cc-plugin-"],
+  "brand_words": ["claude", "anthropic", "anthropics"],
+  "generic_words": ["test", "plugin", "plugins", "demo", "example", "sample", "my", "tool", "tools", "kit", "helper", "helpers", "utils", "utility", "skills", "skill", "agent", "agents", "mcp", "server", "new", "basic", "simple", "starter", "template", "hello", "world", "official"],
+  "manifest_keys": ["$schema", "name", "displayName", "version", "description", "author", "homepage", "repository", "license", "keywords", "metadata", "icon", "documentationUrl", "supportUrl", "privacyPolicyUrl", "termsOfServiceUrl", "defaultEnabled", "engines", "dependencies", "network", "userConfig", "types", "channels", "skills", "commands", "agents", "hooks", "mcpServers", "lspServers", "outputStyles", "workflows", "experimental"],
+  "component_keys": ["skills", "commands", "agents", "hooks", "mcpServers", "lspServers", "outputStyles", "workflows"],
+  "experimental_keys": ["themes", "monitors", "evals"],
+  "userconfig_fields": ["type", "title", "description", "required", "default", "options", "multiple", "sensitive", "min", "max"],
+  "userconfig_types": ["string", "number", "boolean", "directory", "file"],
+  "hook_events": ["SessionStart", "Setup", "UserPromptSubmit", "UserPromptExpansion", "PreSkillShellCommand", "PreToolUse", "PermissionRequest", "PermissionDenied", "PostToolUse", "PostToolUseFailure", "PostToolBatch", "Notification", "MessageDisplay", "SubagentStart", "SubagentStop", "TaskCreated", "TaskCompleted", "Stop", "StopFailure", "Interrupt", "TeammateIdle", "InstructionsLoaded", "ConfigChange", "CwdChanged", "DirectoryAdded", "FileChanged", "WorktreeCreate", "WorktreeRemove", "PreCompact", "PostCompact", "PreModelSwitch", "PostModelSwitch", "Elicitation", "ElicitationResult", "SessionEnd"],
+  "hook_types": ["command", "http", "mcp_tool", "prompt", "agent"],
+  "os_junk": [".DS_Store", "Thumbs.db", "desktop.ini", "__MACOSX"],
+  "windows_device_names": ["con", "prn", "aux", "nul", "com1", "com2", "com3", "com4", "com5", "com6", "com7", "com8", "com9", "lpt1", "lpt2", "lpt3", "lpt4", "lpt5", "lpt6", "lpt7", "lpt8", "lpt9"],
+  "image_exts": [".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"],
+  "font_exts": [".ttf", ".otf", ".woff", ".woff2"],
+  "package_source_files": [".npmrc", ".yarnrc", ".yarnrc.yml", "bunfig.toml", "uv.toml", "pip.conf", "pip.ini", ".pypirc", "pnpm-workspace.yaml"],
+  "lockfiles": ["package-lock.json", "npm-shrinkwrap.json", "bun.lock", "bun.lockb"],
+  "secret_patterns": {
+    "Anthropic API key": "sk-ant-[A-Za-z0-9_-]{20,}",
+    "OpenAI-style key": "\\bsk-[A-Za-z0-9]{32,}",
+    "GitHub token": "\\b(ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}",
+    "AWS access key": "\\bAKIA[0-9A-Z]{16}\\b",
+    "Slack token": "\\bxox[abpors]-[A-Za-z0-9-]{10,}",
+    "Google API key": "\\bAIza[0-9A-Za-z_-]{35}\\b",
+    "Private key block": "-----BEGIN (RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----",
+    "Bearer literal": "Bearer [A-Za-z0-9._-]{24,}"
+  },
+  "env_credential_pattern": "\\$\\{?[A-Z][A-Z0-9_]*(TOKEN|API_KEY|APIKEY|SECRET|PASSWORD|PASSWD|CREDENTIALS?)\\}?"
+}
